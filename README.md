@@ -1,4 +1,4 @@
-Updated: 2026-11-21
+Updated: 2026-11-24
 
 # SOVEREIGN — AI Chief of Staff Platform
 
